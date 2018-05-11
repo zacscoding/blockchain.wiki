@@ -2,5 +2,7 @@
 
 * Core  
 
-* Applied
+* Applied  
+    * [[[Parity]private_network]]
+
 
