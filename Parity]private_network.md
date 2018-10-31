@@ -190,3 +190,16 @@ $curl --data '{"jsonrpc":"2.0","method":"personal_sendTransaction","params":[{"f
 $curl --data '{"jsonrpc":"2.0","method":"eth_getBalance","params":["0x001ca0bb54fcc1d736ccd820f14316dedaafd772", "latest"],"id":1}' -H "Content-Type: application/json" -X POST localhost:8540
 {"jsonrpc":"2.0","result":"0x3b9aca00","id":1}
 ```
+
+---  
+
+```
+sudo apt-get install build-essential cmake libudev-dev
+curl https://sh.rustup.rs -sSf | sh
+source $HOME/.cargo/env
+sudo apt-get install libudev-dev
+git clone https://github.com/paritytech/parity-ethereum
+
+======>>
+cargo build --release --features final
+```
